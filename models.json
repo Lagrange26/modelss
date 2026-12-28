@@ -1,4 +1,66 @@
 {
  "version": 1,
- "models": []
+ "models": [
+  {
+   "id": "bartowski-SmolLM2-135M-Instruct-GGUF-5cbc7d3f1833",
+   "repo": "bartowski/SmolLM2-135M-Instruct-GGUF",
+   "commit": "09816acd5d99df7be770d85ea30822623dab342c",
+   "license": "apache-2.0",
+   "size": 88821251,
+   "files": [
+    {
+     "path": ".gitattributes",
+     "size": 3124,
+     "sha256": "8ee40469103e77beb07ef057fe3d23e25d7b3643bf272ededc9f0b912179f204",
+     "parts": [
+      {
+       "name": "_.gitattributes",
+       "size": 3124,
+       "sha256": "8ee40469103e77beb07ef057fe3d23e25d7b3643bf272ededc9f0b912179f204"
+      }
+     ]
+    },
+    {
+     "path": "README.md",
+     "size": 10039,
+     "sha256": "09b1f05942d11f5c47aac9789dde6fa8e431cdd541028532a7fb6f1c0e63d939",
+     "parts": [
+      {
+       "name": "README.md",
+       "size": 10039,
+       "sha256": "09b1f05942d11f5c47aac9789dde6fa8e431cdd541028532a7fb6f1c0e63d939"
+      }
+     ]
+    },
+    {
+     "path": "SmolLM2-135M-Instruct-IQ3_XS.gguf",
+     "size": 88202080,
+     "sha256": "dfb39501dd5f4b5e0bf0285e195ba044b5fd1b2b26eb12c166c116d5c867bbce",
+     "parts": [
+      {
+       "name": "SmolLM2-135M-Instruct-IQ3_XS.gguf",
+       "size": 88202080,
+       "sha256": "dfb39501dd5f4b5e0bf0285e195ba044b5fd1b2b26eb12c166c116d5c867bbce"
+      }
+     ]
+    },
+    {
+     "path": "SmolLM2-135M-Instruct.imatrix",
+     "size": 606008,
+     "sha256": "1248fc3d0ca9bccec848d20f24e93b03a4c738df1d29016824d909301cdecdd7",
+     "parts": [
+      {
+       "name": "SmolLM2-135M-Instruct.imatrix",
+       "size": 606008,
+       "sha256": "1248fc3d0ca9bccec848d20f24e93b03a4c738df1d29016824d909301cdecdd7"
+      }
+     ]
+    }
+   ],
+   "published": "2026-12-28T10:24:14+00:00",
+   "sources": [
+    "https://github.com/Lagrange26/modelss/releases/download/bartowski-SmolLM2-135M-Instruct-GGUF-5cbc7d3f1833/"
+   ]
+  }
+ ]
 }
